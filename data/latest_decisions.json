@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-24T23:55:59.739044+00:00",
+  "run_time": "2026-12-25T19:34:49.133120+00:00",
   "decisions": [
     {
       "ticker": "AAPL_US_EQ",
@@ -99,7 +99,7 @@
       "indicators": {
         "symbol": "JNJ",
         "current_price": 257.6000061035156,
-        "volume": 95495,
+        "volume": 95485,
         "rsi_14": 65.53,
         "macd": 0.6591,
         "macd_signal": 0.5399,
@@ -128,7 +128,7 @@
       "indicators": {
         "symbol": "WMT",
         "current_price": 124.70999908447266,
-        "volume": 1443493,
+        "volume": 1443341,
         "rsi_14": 78.35,
         "macd": 0.5648,
         "macd_signal": 0.4829,
