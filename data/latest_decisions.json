@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-29T21:04:10.367376+00:00",
+  "run_time": "2026-12-30T02:03:05.833017+00:00",
   "decisions": [
     {
       "ticker": "AAPL_US_EQ",
@@ -40,23 +40,23 @@
       "rejection_reason": "Model error or no response",
       "indicators": {
         "symbol": "JPM",
-        "current_price": 311.2099914550781,
-        "volume": 482852,
-        "rsi_14": 54.71,
-        "macd": 0.2195,
-        "macd_signal": 0.3237,
-        "macd_histogram": -0.1042,
+        "current_price": 311.19000244140625,
+        "volume": 492897,
+        "rsi_14": 54.32,
+        "macd": 0.2179,
+        "macd_signal": 0.3233,
+        "macd_histogram": -0.1055,
         "bb_upper": 311.72,
-        "bb_middle": 311.3,
+        "bb_middle": 311.29,
         "bb_lower": 310.87,
-        "bb_pct": 0.3994,
-        "bb_width": 0.273,
-        "ema_9": 311.22,
+        "bb_pct": 0.3773,
+        "bb_width": 0.2736,
+        "ema_9": 311.21,
         "ema_21": 311.12,
         "ema_trend": "bullish",
         "atr_14": 0.5818,
         "obv_trend": "falling",
-        "price_change_pct": -0.07
+        "price_change_pct": -0.08
       }
     },
     {
@@ -69,23 +69,23 @@
       "rejection_reason": "Model error or no response",
       "indicators": {
         "symbol": "XOM",
-        "current_price": 162.8300018310547,
-        "volume": 2260753,
-        "rsi_14": 63.39,
-        "macd": 0.7063,
-        "macd_signal": 0.7531,
-        "macd_histogram": -0.0468,
+        "current_price": 162.83999633789062,
+        "volume": 2288186,
+        "rsi_14": 63.58,
+        "macd": 0.7071,
+        "macd_signal": 0.7532,
+        "macd_histogram": -0.0461,
         "bb_upper": 164.07,
         "bb_middle": 162.33,
         "bb_lower": 160.6,
-        "bb_pct": 0.6436,
-        "bb_width": 2.1369,
+        "bb_pct": 0.6463,
+        "bb_width": 2.1376,
         "ema_9": 162.89,
         "ema_21": 162.3,
         "ema_trend": "bullish",
-        "atr_14": 0.4192,
+        "atr_14": 0.4196,
         "obv_trend": "falling",
-        "price_change_pct": -0.14
+        "price_change_pct": -0.13
       }
     },
     {
@@ -98,23 +98,23 @@
       "rejection_reason": "Model error or no response",
       "indicators": {
         "symbol": "JNJ",
-        "current_price": 259.7900085449219,
-        "volume": 463407,
-        "rsi_14": 61.63,
-        "macd": 0.3546,
-        "macd_signal": 0.3927,
-        "macd_histogram": -0.0382,
-        "bb_upper": 260.74,
-        "bb_middle": 259.33,
-        "bb_lower": 257.93,
-        "bb_pct": 0.6615,
-        "bb_width": 1.0869,
-        "ema_9": 259.25,
+        "current_price": 259.82000732421875,
+        "volume": 480178,
+        "rsi_14": 61.88,
+        "macd": 0.3569,
+        "macd_signal": 0.3932,
+        "macd_histogram": -0.0362,
+        "bb_upper": 260.75,
+        "bb_middle": 259.34,
+        "bb_lower": 257.92,
+        "bb_pct": 0.6714,
+        "bb_width": 1.0884,
+        "ema_9": 259.26,
         "ema_21": 258.99,
         "ema_trend": "bullish",
         "atr_14": 0.6477,
         "obv_trend": "rising",
-        "price_change_pct": 0.09
+        "price_change_pct": 0.1
       }
     },
     {
