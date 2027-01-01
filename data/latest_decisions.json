@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T01:47:51.428882+00:00",
+  "run_time": "2027-01-01T21:10:14.812952+00:00",
   "decisions": [
     {
       "ticker": "AAPL_US_EQ",
@@ -12,10 +12,10 @@
       "indicators": {
         "symbol": "AAPL",
         "current_price": 336.8399963378906,
-        "volume": 4156846,
-        "rsi_14": 36.63,
-        "macd": -1.2466,
-        "macd_signal": -1.4048,
+        "volume": 4156737,
+        "rsi_14": 36.65,
+        "macd": -1.2468,
+        "macd_signal": -1.4051,
         "macd_histogram": 0.1582,
         "bb_upper": 340.0,
         "bb_middle": 337.55,
@@ -25,8 +25,8 @@
         "ema_9": 336.88,
         "ema_21": 337.87,
         "ema_trend": "bearish",
-        "atr_14": 1.0819,
-        "obv_trend": "rising",
+        "atr_14": 1.0823,
+        "obv_trend": "falling",
         "price_change_pct": -0.1
       }
     },
@@ -41,7 +41,7 @@
       "indicators": {
         "symbol": "JPM",
         "current_price": 305.29998779296875,
-        "volume": 798779,
+        "volume": 798777,
         "rsi_14": 30.76,
         "macd": -1.2541,
         "macd_signal": -1.3348,
@@ -112,7 +112,7 @@
         "ema_9": 256.77,
         "ema_21": 257.24,
         "ema_trend": "bearish",
-        "atr_14": 0.5868,
+        "atr_14": 0.5863,
         "obv_trend": "rising",
         "price_change_pct": 0.11
       }
@@ -128,7 +128,7 @@
       "indicators": {
         "symbol": "WMT",
         "current_price": 123.19000244140625,
-        "volume": 2559368,
+        "volume": 2559304,
         "rsi_14": 47.79,
         "macd": -0.2141,
         "macd_signal": -0.283,
